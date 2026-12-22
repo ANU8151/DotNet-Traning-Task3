@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="Exercise.Eight/Exercise.Eight.csproj" />
+  <Project Path="Exercise.Five/Exercise.Five.csproj" />
+  <Project Path="Exercise.Four/Exercise.Four.csproj" />
+  <Project Path="Exercise.Nine/Exercise.Nine.csproj" />
+  <Project Path="Exercise.One/Exercise.One.csproj" />
+  <Project Path="Exercise.Seven/Exercise.Seven.csproj" />
+  <Project Path="Exercise.Six/Exercise.Six.csproj" />
+  <Project Path="Exercise.Three/Exercise.Three.csproj" />
+  <Project Path="Exercise.Two/Exercise.Two.csproj" />
+</Solution>
